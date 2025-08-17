@@ -1,7 +1,14 @@
+html {
+  text-align: center;
+  background: linear-gradient(100deg, #282c34, #45afcd);
+  color: #fff;
+}
 .App {
   text-align: center;
+  /* background: linear-gradient(145deg, #282c34, #61dafb); */
+  color: #fff;
+  background: linear-gradient(100deg, #282c34, #45afcd);
 }
-
 .App-logo {
   height: 40vmin;
   pointer-events: none;
@@ -14,7 +21,7 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: #0051f4;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
