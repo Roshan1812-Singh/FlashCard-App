@@ -1,9 +1,17 @@
+.container-footer {
+    display: grid;
+    align-items: center;
+    grid-template-columns: repeat(auto-fill, minmax(80vw, 1fr));
+    gap: 1rem;
+}
+
 .footer {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
     border-top: 2px solid #fff;
     padding: 10px;
+    margin-top: auto;
 }
 
 .lang {
@@ -12,12 +20,12 @@
     align-items: center;
 }
 
-.lang img{
+.lang img {
     width: max(2.5vw, 10px);
     border-radius: 20px;
 }
 
-.lang h3{
+.lang h3 {
     margin-left: 5px;
     font-size: 20px;
     font-weight: 600;
@@ -29,24 +37,24 @@
     align-items: center;
 }
 
-.social a{
+.social a {
     display: flex;
     justify-content: space-between;
     margin-left: 50px;
 }
 
-.social a img{
+.social a img {
     width: max(3vw, 14px);
     border-radius: 60px;
 }
 
-.contact{
+.contact {
     display: flex;
     justify-content: space-evenly;
     align-items: center;
 }
 
-.contact p{
+.contact p {
     font-size: 20px;
     font-weight: 600;
     margin-left: 15px;

@@ -1,3 +1,10 @@
+.header-conntainer {
+    display: grid;
+    align-items: center;
+    grid-template-columns: repeat(auto-fill, minmax(80vw, 1fr));
+    gap: 1rem;
+}
+
 .head{
     display: flex;
     justify-content: space-between;
@@ -46,14 +53,14 @@
     cursor: pointer;
 }
 
-.btn{
+.btn1{
     display: flex;
     justify-content: space-between;
     align-items: center;
     margin-right: 10px;
 }
 
-.btn button{
+.btn1 button{
     padding: 10px;
     border-radius: 10px;
     background: #325a6b;
